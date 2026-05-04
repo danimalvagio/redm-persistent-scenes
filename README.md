@@ -23,8 +23,7 @@ A professional, high-performance 3D text scene system for RedM. This repository 
 - `/scenedel` - Remove your own scene.
 - `/delscene` - Admin cleanup command.
 
-## 🖼️ Showcase
-*Check the screenshot in the root folder to see the rendering quality.*
+
 
 ---
 ### Developer Portfolio
